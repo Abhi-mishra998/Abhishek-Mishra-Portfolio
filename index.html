@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Abhishek Mishra — Cloud & DevOps Portfolio. AWS, Kubernetes, Terraform, CI/CD. Projects, skills, and achievements." />
+    <meta
+      property="og:title"
+      content="Abhishek Mishra — Cloud & DevOps Portfolio" />
+    <meta
+      property="og:description"
+      content="Cloud/DevOps projects, skills, internships, and achievements by Abhishek Mishra." />
+    <meta property="og:image" content="assets/og-image.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Abhishek Mishra — Cloud & DevOps Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/favicon.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-1ycn6IcaQQ40/J6MdXk5bQ5V7S3Q5Y1LQJ5Gx8W4Qm5OXYa7sWkqQwV3q3m2P8b6rQ9Hc0ULtqz8Qv2N9WZ0Ww=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+  </head>
+  <body class="theme--light">
+    <!-- Header / Navigation -->
+    <header id="top" class="site-header" aria-label="Primary header">
+      <div class="container header__inner">
+        <a href="#top" class="logo" aria-label="Go to homepage"
+          >AM<span>.</span></a
+        >
+
+        <nav class="nav" aria-label="Primary navigation">
+          <button
+            id="navToggle"
+            class="nav__toggle"
+            aria-controls="primaryMenu"
+            aria-expanded="false"
+            aria-label="Open menu">
+            <span class="nav__bar" aria-hidden="true"></span>
+            <span class="nav__bar" aria-hidden="true"></span>
+            <span class="nav__bar" aria-hidden="true"></span>
+          </button>
+
+          <ul id="primaryMenu" class="nav__menu" data-focus-trap="false">
+            <li><a class="nav__link" href="#about">About</a></li>
+            <li><a class="nav__link" href="#projects">Projects</a></li>
+            <li><a class="nav__link" href="#skills">Skills</a></li>
+            <li><a class="nav__link" href="#testimonials">Testimonials</a></li>
+            <li><a class="nav__link" href="#experience">Experience</a></li>
+            <li><a class="nav__link" href="#contact">Contact</a></li>
+            <li><a class="nav__link" href="projects.html">All Projects</a></li>
+            <li>
+              <li><a class="nav__link" href="#achievements">Achievements</a></li>
+              <a
+                class="btn btn--sm btn--secondary"
+                href="assets/CV.pdf"
+                download
+                rel="noopener"
+                >Download CV</a
+              >
+            </li>
+            <li>
+              <button
+                id="themeToggle"
+                class="btn btn--sm btn--ghost"
+                aria-label="Toggle theme"
+                title="Toggle theme">
+                <i class="fa-solid fa-circle-half-stroke"></i>
+              </button>
+            </li>
+            <li>
+              <a class="btn btn--sm btn--primary" href="#contact">Hire Me</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <!-- Hero -->
+      <section id="hero" class="section hero" aria-label="Hero">
+        <div class="container hero__inner">
+          <div class="hero__left">
+            <p class="eyebrow">Cloud & DevOps • Open to opportunities</p>
+            <h1 class="hero__title">
+              Hi, I'm <span class="text-gradient">Abhishek Mishra</span>
+            </h1>
+            <p class="hero__subtitle">
+              B.Tech (Hons) IT — Cybersecurity at PIET, Kurukshetra University.
+              I build scalable cloud solutions and automate workflows using AWS,
+              Kubernetes, Terraform, Docker, and CI/CD.
+            </p>
+            <div class="hero__ctas">
+              <a href="#projects" class="btn btn--primary">View Projects</a>
+              <a href="#contact" class="btn btn--secondary">Contact Me</a>
+            </div>
+            <ul class="hero__highlights">
+              <li>
+                <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
+                20+ Projects
+              </li>
+              <li>
+                <i class="fa-solid fa-certificate" aria-hidden="true"></i> 50+
+                Certifications
+              </li>
+              <li>
+                <i class="fa-solid fa-briefcase" aria-hidden="true"></i> 4
+                Internships
+              </li>
+            </ul>
+          </div>
+          <div class="hero__right">
+            <figure class="hero__card" aria-label="Profile image">
+              <img
+                src="front1.jpg"
+                alt="Portrait of Abhishek Mishra"
+                loading="eager"
+                class="hero__img" />
+            </figure>
+            <svg
+              class="hero__blob"
+              viewBox="0 0 600 600"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <g transform="translate(300,300)">
+                <path
+                  d="M120,-154.1C157.3,-134.6,193.6,-103.6,208.4,-64C223.2,-24.4,216.5,23.8,195.6,64.2C174.8,104.6,139.7,137.1,101.7,160.4C63.7,183.6,22.8,197.6,-16.7,200.9C-56.2,204.2,-94.2,196.8,-124.8,176.2C-155.4,155.5,-178.6,121.6,-190.3,83.2C-202,44.9,-202.2,2.1,-193.3,-37.7C-184.4,-77.6,-166.5,-114.5,-138.4,-140.2C-110.2,-165.9,-71.9,-180.4,-32,-186.9C7.9,-193.5,47.6,-192,120,-154.1Z"
+                  fill="currentColor" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section" aria-label="About">
+        <div class="container grid grid--2">
+          <figure class="about__media card">
+            <img
+              src="about.jpg"
+              alt="Abhishek collaborating at a desk"
+              loading="lazy" />
+          </figure>
+          <article class="about__content">
+            <h2>About Me</h2>
+            <p>
+              I'm a B.Tech (Hons) student specializing in Information Technology
+              – Cybersecurity at Panipat Institute of Engineering & Technology,
+              Kurukshetra University. I have a strong foundation in AWS, Linux,
+              CI/CD, Terraform, Docker, and Kubernetes, and I'm passionate about
+              building scalable cloud solutions and automating workflows with
+              DevOps tools.
+            </p>
+            <p>
+              Hands-on experience through internships & projects includes
+              deploying apps on AWS, automating infrastructure with Terraform,
+              and integrating CI/CD pipelines using Jenkins & GitHub Actions.
+              Major projects: AI-powered Virtual Lawyer, Gesture-Controlled
+              Virtual Mouse, and a Tour & Travel Booking Platform.
+            </p>
+            <p>
+              Currently expanding into DevSecOps, Grafana, Prometheus, and
+              preparing for the AWS Solution Architect certification. My goal:
+              start as a Cloud/DevOps Engineer in a product-based company
+              delivering secure, efficient, and innovative solutions.
+            </p>
+            <ul class="about__highlights">
+              <li class="about__item">
+                <i class="fa-solid fa-cloud" aria-hidden="true"></i> Cloud on
+                AWS (EC2, S3, IAM, VPC, R53, Lambda)
+              </li>
+              <li class="about__item">
+                <i class="fa-solid fa-gears" aria-hidden="true"></i> CI/CD with
+                Jenkins & GitHub Actions
+              </li>
+              <li class="about__item">
+                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                DevSecOps, Monitoring with Grafana & Prometheus
+              </li>
+            </ul>
+            <a
+              href="assets/CV.pdf"
+              class="btn btn--secondary"
+              download
+              rel="noopener"
+              >Download Resume</a
+            >
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section" aria-label="Skills">
+        <div class="container">
+          <h2>Skills & Expertise</h2>
+          <p class="section__intro">
+            Cloud & Infrastructure, CI/CD & Automation, Programming & Scripting,
+            Monitoring & Security.
+          </p>
+          <div class="skills grid grid--5">
+            <!-- Cloud & Infra -->
+            <div class="skill card">
+              <i class="fa-solid fa-cloud skill__icon" aria-hidden="true"></i>
+              <h3>AWS</h3>
+              <p>EC2, S3, IAM, VPC, Route 53, Lambda</p>
+              <div class="progress">
+                <span
+                  class="progress__bar"
+                  style="--value: 85%"
+                  aria-valuenow="85"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  role="progressbar"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i
+                class="fa-solid fa-screwdriver-wrench skill__icon"
+                aria-hidden="true"></i>
+              <h3>Terraform</h3>
+              <p>IaC for AWS & Nginx</p>
+              <div class="progress">
+                <span
+                  class="progress__bar"
+                  style="--value: 80%"
+                  aria-valuenow="80"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  role="progressbar"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i class="fa-brands fa-docker skill__icon" aria-hidden="true"></i>
+              <h3>Docker</h3>
+              <p>Images, Compose</p>
+              <div class="progress">
+                <span
+                  class="progress__bar"
+                  style="--value: 80%"
+                  aria-valuenow="80"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  role="progressbar"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i
+                class="fa-solid fa-network-wired skill__icon"
+                aria-hidden="true"></i>
+              <h3>Kubernetes</h3>
+              <p>Workloads & Services</p>
+              <div class="progress">
+                <span
+                  class="progress__bar"
+                  style="--value: 75%"
+                  aria-valuenow="75"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  role="progressbar"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i class="fa-solid fa-fire skill__icon" aria-hidden="true"></i>
+              <h3>Firebase</h3>
+              <p>Hosting & Auth</p>
+              <div class="progress">
+                <span
+                  class="progress__bar"
+                  style="--value: 60%"
+                  aria-valuenow="60"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  role="progressbar"></span>
+              </div>
+            </div>
+            <!-- CI/CD & Automation -->
+            <div class="skill card">
+              <i
+                class="fa-brands fa-jenkins skill__icon"
+                aria-hidden="true"></i>
+              <h3>Jenkins</h3>
+              <p>Pipelines & agents</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 75%"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i class="fa-brands fa-github skill__icon" aria-hidden="true"></i>
+              <h3>GitHub Actions</h3>
+              <p>CI/CD workflows</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 80%"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i
+                class="fa-solid fa-boxes-packing skill__icon"
+                aria-hidden="true"></i>
+              <h3>Ansible</h3>
+              <p>Config mgmt</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 65%"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i
+                class="fa-solid fa-code-branch skill__icon"
+                aria-hidden="true"></i>
+              <h3>Git & GitHub</h3>
+              <p>Version control</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 85%"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i class="fa-solid fa-bolt skill__icon" aria-hidden="true"></i>
+              <h3>CI/CD Pipelines</h3>
+              <p>Build, Test, Deploy</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 80%"></span>
+              </div>
+            </div>
+            <!-- Programming & Scripting -->
+            <div class="skill card">
+              <i class="fa-brands fa-python skill__icon" aria-hidden="true"></i>
+              <h3>Python</h3>
+              <p>Scripting & APIs</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 75%"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i
+                class="fa-solid fa-terminal skill__icon"
+                aria-hidden="true"></i>
+              <h3>Bash</h3>
+              <p>Automation</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 80%"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i class="fa-brands fa-linux skill__icon" aria-hidden="true"></i>
+              <h3>Linux</h3>
+              <p>Ubuntu</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 85%"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i class="fa-brands fa-react skill__icon" aria-hidden="true"></i>
+              <h3>React.js</h3>
+              <p>UI development</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 60%"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i
+                class="fa-brands fa-node-js skill__icon"
+                aria-hidden="true"></i>
+              <h3>Node.js</h3>
+              <p>APIs</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 60%"></span>
+              </div>
+            </div>
+            <!-- Monitoring & Security -->
+            <div class="skill card">
+              <i
+                class="fa-solid fa-chart-line skill__icon"
+                aria-hidden="true"></i>
+              <h3>Grafana</h3>
+              <p>Dashboards</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 65%"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i
+                class="fa-solid fa-satellite-dish skill__icon"
+                aria-hidden="true"></i>
+              <h3>Prometheus</h3>
+              <p>Metrics</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 65%"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i
+                class="fa-solid fa-stopwatch skill__icon"
+                aria-hidden="true"></i>
+              <h3>AWS CloudWatch</h3>
+              <p>Monitoring</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 70%"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i
+                class="fa-solid fa-shield-dog skill__icon"
+                aria-hidden="true"></i>
+              <h3>AWS CloudTrail</h3>
+              <p>Audit</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 70%"></span>
+              </div>
+            </div>
+            <div class="skill card">
+              <i
+                class="fa-solid fa-user-shield skill__icon"
+                aria-hidden="true"></i>
+              <h3>DevSecOps</h3>
+              <p>Security-first</p>
+              <div class="progress">
+                <span class="progress__bar" style="--value: 60%"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section" aria-label="Projects">
+        <div class="container">
+          <h2>Featured Projects</h2>
+          <p class="section__intro">
+            A selection of Cloud/DevOps work with modern tooling.
+          </p>
+
+          <div class="projects grid grid--3">
+            <article class="project card">
+              <figure class="project__media">
+                <img
+                  src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop"
+                  alt="AI-powered Virtual Lawyer preview"
+                  loading="lazy" />
+              </figure>
+              <div class="project__body">
+                <h3 class="project__title">Smart Virtual Lawyer</h3>
+                <p class="project__summary">
+                  AI-powered legal chatbot that retrieves documents and connects
+                  users with lawyers via real-time video.
+                </p>
+                <ul class="chips">
+                  <li>React.js</li>
+                  <li>Flask</li>
+                  <li>OpenAI API</li>
+                  <li>WebRTC</li>
+                </ul>
+                <div class="project__actions">
+                  <a
+                    href="#"
+                    class="btn btn--ghost"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Live Demo</a
+                  >
+                  <a
+                    href="#"
+                    class="btn btn--ghost"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Code</a
+                  >
+                  <button class="btn btn--primary project__details">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project card">
+              <figure class="project__media">
+                <img
+                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+                  alt="Gesture-controlled virtual mouse preview"
+                  loading="lazy" />
+              </figure>
+              <div class="project__body">
+                <h3 class="project__title">Gesture‑Controlled Virtual Mouse</h3>
+                <p class="project__summary">
+                  Touch‑free cursor control using hand gestures and computer
+                  vision.
+                </p>
+                <ul class="chips">
+                  <li>Python</li>
+                  <li>OpenCV</li>
+                  <li>MediaPipe</li>
+                </ul>
+                <div class="project__actions">
+                  <a
+                    href="#"
+                    class="btn btn--ghost"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Live Demo</a
+                  >
+                  <a
+                    href="#"
+                    class="btn btn--ghost"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Code</a
+                  >
+                  <button class="btn btn--primary project__details">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project card">
+              <figure class="project__media">
+                <img
+                  src="https://images.unsplash.com/photo-1532619187608-e5375cab36aa?q=80&w=1200&auto=format&fit=crop"
+                  alt="Tour & Travel Booking Platform preview"
+                  loading="lazy" />
+              </figure>
+              <div class="project__body">
+                <h3 class="project__title">Tour & Travel Booking Platform</h3>
+                <p class="project__summary">
+                  Full‑stack booking platform on AWS EC2 with secure SSH and VPC
+                  setup.
+                </p>
+                <ul class="chips">
+                  <li>React.js</li>
+                  <li>Node.js</li>
+                  <li>AWS EC2</li>
+                  <li>IAM</li>
+                </ul>
+                <div class="project__actions">
+                  <a
+                    href="#"
+                    class="btn btn--ghost"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Live Demo</a
+                  >
+                  <a
+                    href="#"
+                    class="btn btn--ghost"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Code</a
+                  >
+                  <button class="btn btn--primary project__details">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project card">
+              <figure class="project__media">
+                <img
+                  src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop"
+                  alt="Automated CI/CD pipeline preview"
+                  loading="lazy" />
+              </figure>
+              <div class="project__body">
+                <h3 class="project__title">Automated CI/CD Pipeline</h3>
+                <p class="project__summary">
+                  End‑to‑end CI/CD with AWS CodePipeline, GitHub Actions, and
+                  automated testing.
+                </p>
+                <ul class="chips">
+                  <li>AWS CodePipeline</li>
+                  <li>GitHub Actions</li>
+                  <li>Jenkins</li>
+                  <li>Docker</li>
+                </ul>
+                <div class="project__actions">
+                  <a
+                    href="#"
+                    class="btn btn--ghost"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Live Demo</a
+                  >
+                  <a
+                    href="#"
+                    class="btn btn--ghost"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Code</a
+                  >
+                  <button class="btn btn--primary project__details">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project card">
+              <figure class="project__media">
+                <img
+                  src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1200&auto=format&fit=crop"
+                  alt="Static site deployment with AWS preview"
+                  loading="lazy" />
+              </figure>
+              <div class="project__body">
+                <h3 class="project__title">
+                  Static Website Deployment with AWS
+                </h3>
+                <p class="project__summary">
+                  S3, CodeCommit, CodeBuild, CodePipeline with CloudWatch
+                  monitoring.
+                </p>
+                <ul class="chips">
+                  <li>AWS S3</li>
+                  <li>CodeCommit</li>
+                  <li>CodeBuild</li>
+                  <li>CloudWatch</li>
+                </ul>
+                <div class="project__actions">
+                  <a
+                    href="#"
+                    class="btn btn--ghost"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Live Demo</a
+                  >
+                  <a
+                    href="#"
+                    class="btn btn--ghost"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Code</a
+                  >
+                  <button class="btn btn--primary project__details">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project card">
+              <figure class="project__media">
+                <img
+                  src="https://images.unsplash.com/photo-1547658719-da2b51169166?q=80&w=1200&auto=format&fit=crop"
+                  alt="Terraform Docker Nginx deployment preview"
+                  loading="lazy" />
+              </figure>
+              <div class="project__body">
+                <h3 class="project__title">Terraform + Docker + Nginx</h3>
+                <p class="project__summary">
+                  Automated Nginx deployment using IaC and containerized
+                  services.
+                </p>
+                <ul class="chips">
+                  <li>Terraform</li>
+                  <li>Docker</li>
+                  <li>Nginx</li>
+                </ul>
+                <div class="project__actions">
+                  <a
+                    href="#"
+                    class="btn btn--ghost"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Live Demo</a
+                  >
+                  <a
+                    href="#"
+                    class="btn btn--ghost"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Code</a
+                  >
+                  <button class="btn btn--primary project__details">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Case Study -->
+      <section
+        id="case-study"
+        class="section section--accent"
+        aria-label="Featured case study">
+        <div class="container case grid grid--2">
+          <div>
+            <h2>Case Study: CI/CD Acceleration</h2>
+            <p>
+              Reduced deployment time by 60% using GitHub Actions +
+              CodePipeline, with automated tests and infra checks.
+            </p>
+            <ul class="list">
+              <li>Problem: Slow, manual releases</li>
+              <li>Approach: Pipelines, caching, parallel jobs</li>
+              <li>Result: 60% faster, fewer regressions</li>
+            </ul>
+          </div>
+          <figure class="card">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop"
+              alt="CI/CD pipelines dashboard"
+              loading="lazy" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section id="testimonials" class="section" aria-label="Testimonials">
+        <div class="container">
+          <h2>What People Say</h2>
+          <div class="carousel" data-carousel>
+            <div class="carousel__track">
+              <article class="testimonial card">
+                <blockquote>
+                  “Abhishek is proactive and delivers reliable DevOps
+                  solutions.”
+                </blockquote>
+                <p class="testimonial__meta">Mentor — Cloud Program</p>
+              </article>
+              <article class="testimonial card">
+                <blockquote>
+                  “Great grasp of AWS and CI/CD. Quick to learn and execute.”
+                </blockquote>
+                <p class="testimonial__meta">Team Lead — Internship</p>
+              </article>
+              <article class="testimonial card">
+                <blockquote>
+                  “Strong ownership and clarity in documenting infra and
+                  pipelines.”
+                </blockquote>
+                <p class="testimonial__meta">Faculty — PIET</p>
+              </article>
+            </div>
+            <div class="carousel__controls">
+              <button
+                class="carousel__btn"
+                data-prev
+                aria-label="Previous testimonial">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button
+                class="carousel__btn"
+                data-next
+                aria-label="Next testimonial">
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button>
+              <button
+                class="carousel__btn"
+                data-pause
+                aria-pressed="false"
+                aria-label="Pause autoplay">
+                <i class="fa-solid fa-pause" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section" aria-label="Experience timeline">
+        <div class="container">
+          <h2>Experience</h2>
+          <ol class="timeline">
+            <li class="timeline__item">
+              <div class="timeline__marker" aria-hidden="true"></div>
+              <div class="timeline__content card">
+                <h3>Cloud/DevOps Intern</h3>
+                <p class="muted">2024 — 2025</p>
+                <ul class="list">
+                  <li>Built CI/CD with GitHub Actions and CodePipeline</li>
+                  <li>Dockerized services and deployed to AWS EC2</li>
+                </ul>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <div class="timeline__marker" aria-hidden="true"></div>
+              <div class="timeline__content card">
+                <h3>DevOps Trainee</h3>
+                <p class="muted">2023 — 2024</p>
+                <ul class="list">
+                  <li>Automated infra with Terraform</li>
+                  <li>Monitored stacks using CloudWatch and Grafana</li>
+                </ul>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <div class="timeline__marker" aria-hidden="true"></div>
+              <div class="timeline__content card">
+                <h3>Academic Projects — PIET</h3>
+                <p class="muted">2021 — 2023</p>
+                <ul class="list">
+                  <li>AI-powered Virtual Lawyer (React + Flask + OpenAI)</li>
+                  <li>Gesture-Based Virtual Mouse (Python + CV)</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+<!-- Achievements & Recognition -->
+<section id="achievements" class="section" aria-label="Achievements and recognition">
+  <div class="container">
+    <h2>Achievements & Recognition</h2>
+    <p class="section__intro">Milestones that highlight my dedication and impact.</p>
+
+    <div class="grid grid--3">
+      <article class="card" data-reveal>
+        <div class="achievement__body" style="padding:20px;">
+          <h3 class="achievement__title"><i class="fa-solid fa-star" aria-hidden="true"></i> NPTEL Discipline Star</h3>
+          <p class="muted">Recognized with 20 credits earned for consistent excellence across multiple technical courses.</p>
+        </div>
+      </article>
+
+      <article class="card" data-reveal>
+        <div class="achievement__body" style="padding:20px;">
+          <h3 class="achievement__title"><i class="fa-solid fa-trophy" aria-hidden="true"></i> Best Leadership Award</h3>
+          <p class="muted">Recognized by PIET for outstanding leadership and contribution to the institute.</p>
+        </div>
+      </article>
+
+      <article class="card" data-reveal>
+        <div class="achievement__body" style="padding:20px;">
+          <h3 class="achievement__title"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i> Hackathon Achievement</h3>
+          <p class="muted">KR Mangalam University Hackathon (2nd Round, 2023): Built an AI-driven educational app for interactive learning.</p>
+        </div>
+      </article>
+
+      <article class="card" data-reveal>
+        <div class="achievement__body" style="padding:20px;">
+          <h3 class="achievement__title"><i class="fa-solid fa-cloud" aria-hidden="true"></i> Oracle Cloud Infrastructure</h3>
+          <p class="muted">2025 AI Foundations Associate certification for cloud and AI expertise.</p>
+        </div>
+      </article>
+
+      <article class="card" data-reveal>
+        <div class="achievement__body" style="padding:20px;">
+          <h3 class="achievement__title"><i class="fa-brands fa-aws" aria-hidden="true"></i> AWS Certification</h3>
+          <p class="muted">Cloud Computing using AWS certification demonstrating cloud platform expertise.</p>
+        </div>
+      </article>
+
+      <article class="card" data-reveal>
+        <div class="achievement__body" style="padding:20px;">
+          <h3 class="achievement__title"><i class="fa-solid fa-medal" aria-hidden="true"></i> Academic Excellence</h3>
+          <p class="muted">Maintaining 8+ CGPA in B.Tech (Hons) IT — Cybersecurity program.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+      <!-- Contact -->
+      <section
+        id="contact"
+        class="section"
+        aria-label="Contact form and details">
+        <div class="container grid grid--2">
+          <article>
+            <h2>Get In Touch</h2>
+            <p class="section__intro">
+              I’d love to hear about your project or opportunity.
+            </p>
+            <form id="contactForm" novalidate>
+              <div class="form__group">
+                <label for="name">Your Name</label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  required />
+                <p
+                  class="form__error"
+                  id="error-name"
+                  role="status"
+                  aria-live="polite"></p>
+              </div>
+              <div class="form__group">
+                <label for="email">Your Email</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required />
+                <p
+                  class="form__error"
+                  id="error-email"
+                  role="status"
+                  aria-live="polite"></p>
+              </div>
+              <div class="form__group">
+                <label for="subject">Subject</label>
+                <input id="subject" name="subject" type="text" required />
+                <p
+                  class="form__error"
+                  id="error-subject"
+                  role="status"
+                  aria-live="polite"></p>
+              </div>
+              <div class="form__group">
+                <label for="message">Your Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required></textarea>
+                <p
+                  class="form__error"
+                  id="error-message"
+                  role="status"
+                  aria-live="polite"></p>
+              </div>
+              <div class="form__group hp" aria-hidden="true">
+                <label for="company">Company</label>
+                <input
+                  id="company"
+                  name="company"
+                  type="text"
+                  tabindex="-1"
+                  autocomplete="off" />
+              </div>
+              <button type="submit" class="btn btn--primary">
+                Send Message
+              </button>
+              <p class="muted">
+                Note: Demo only — connect a server or form service for
+                production.
+              </p>
+            </form>
+          </article>
+          <aside class="card contact__aside">
+  <h3>Contact Details</h3>
+  <ul class="contact-list">
+    <li>
+      <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" 
+           alt="Email Logo" class="contact-icon" />
+      <a href="mailto:abhishekmmishra09896@gmail.com">
+        abhishekmmishra09896@gmail.com
+      </a>
+    </li>
+    <li>
+      <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" 
+           alt="GitHub Logo" class="contact-icon" />
+      <a href="https://github.com/abhishek998" 
+         target="_blank" rel="noopener noreferrer">
+        https://github.com/Abhi-mishra998
+      </a>
+    </li>
+    <li>
+      <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" 
+           alt="LinkedIn Logo" class="contact-icon" />
+      <a href="https://www.linkedin.com/in/abhishek-mishra-49888123b" 
+         target="_blank" rel="noopener noreferrer">
+        linkedin.com/in/abhishek-mishra-49888123b
+      </a>
+    </li>
+  </ul>
+
+  <!-- Social Icons -->
+  <div class="socials">
+    <a href="https://github.com/Abhi-mishra998" 
+       aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+      <i class="fa-brands fa-github"></i>
+    </a>
+    <a href="https://www.linkedin.com/in/abhishek-mishra-49888123b" 
+       aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+      <i class="fa-brands fa-linkedin"></i>
+    </a>
+    <a href="mailto:abhishekmmishra09896@gmail.com" aria-label="Email">
+      <i class="fa-solid fa-envelope"></i>
+    </a>
+  </div>
+
+  <!-- Map or illustration -->
+  <figure class="map">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.0034350294556!2d80.9461665150454!3d26.8466933831557!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399be2f09e4b6c0b%3A0xdeb67e4a7d63f51a!2sLucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1693746742000!5m2!1sen!2sin"
+    width="100%"
+    height="250"
+    style="border:0; border-radius: 10px;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</figure>
+
+</aside>
+<!-- Footer -->
+<footer class="footer" aria-label="Site footer">
+  <div class="container grid grid--3">
+    <!-- Brand Info -->
+    <section>
+      <h3 class="logo">AM<span>.</span></h3>
+      <p class="muted">
+        Cloud & DevOps — secure, efficient, and innovative solutions.
+      </p>
+      <div class="social-links">
+        <a href="https://github.com/" target="_blank" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://twitter.com/" target="_blank" aria-label="Twitter">
+          <i class="fab fa-twitter"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section>
+      <h4>Quick Links</h4>
+      <ul class="list list--links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </section>
+
+    <!-- Newsletter -->
+    <section>
+      <h4>Newsletter</h4>
+      <form id="newsletterForm" class="newsletter" novalidate>
+        <label for="newsletterEmail" class="visually-hidden">Email address</label>
+        <input
+          id="newsletterEmail"
+          type="email"
+          placeholder="you@example.com"
+          required />
+        <button type="submit" class="btn btn--primary btn--sm">
+          Subscribe
+        </button>
+      </form>
+    </section>
+  </div>
+
+  <!-- Divider -->
+  <hr class="footer-divider" />
+
+  <!-- Copyright -->
+  <div class="container footer__bottom">
+    <p class="muted">
+      © <span id="year"></span> Abhishek Mishra. All Rights Reserved ❤️
+    </p>
+  </div>
+</footer>
+
+
+    <!-- Project Detail Modal Template -->
+    <div
+      id="projectModal"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="projectModalTitle">
+      <div class="modal__overlay" data-close></div>
+      <div class="modal__content card" role="document">
+        <button class="modal__close" aria-label="Close details" data-close>
+          &times;
+        </button>
+        <h3 id="projectModalTitle">Project Title</h3>
+        <p class="muted" id="projectModalDesc">
+          Project description will appear here.
+        </p>
+        <div class="modal__gallery">
+          <img
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop"
+            alt="Project screenshot"
+            loading="lazy" />
+        </div>
+        <ul class="list">
+          <li>
+            <strong>Challenges:</strong> Example challenge and constraints.
+          </li>
+          <li><strong>Solution:</strong> Key decisions and approaches.</li>
+          <li><strong>Role:</strong> Cloud/DevOps Engineer</li>
+        </ul>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
